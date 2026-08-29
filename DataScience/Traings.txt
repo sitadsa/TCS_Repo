@@ -1,0 +1,5 @@
+cloud.google.com/training/data-engineering-and-analytics
+
+cloud.google.com/training/machinelearning-ai
+
+https://atlassian-confluence.ybs.com/display/TAB/Tableau+Centre+of+Excellence 

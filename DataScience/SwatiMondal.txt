@@ -1,0 +1,14 @@
+https://uk.linkedin.com/in/swati-mondal-564461186
+
+Experienced Data Engineer with a strong background in developing and implementing data models, ETL processes, and data pipelines. Over 12 years of experience in Tata Consultancy Services with multiple data products development in financial services, banking and manufacturing industries. Performed roles as Technical Lead, Senior Data Engineer and ETL Developer. Skilled in cloud-based technologies, optimising data infrastructure to improve business outcomes. Proactive and detail-oriented team player with excellent communication skills, dedicated to delivering high-quality solutions that drive organisational growth.
+
+
+
+Data Engineer with 10+ years of experience designing and building scalable cloud-based data platforms and ELT pipelines. Expertise includes migrating large on-premise data warehouses to Snowflake on AWS, leveraging advanced Snowflake features such as SnowPipe, Streams, Tasks, Time Travel, and Stored Procedures. Skilled in using dbt (data build tool) to create modular, maintainable, and tested data transformation workflows that accelerate development and improve data quality. Authorized to work in the UK without visa sponsorship and available to contribute immediately.
+
+Have experience in managing and mentoring new recruits giving a smooth transition of both technical and functional aspects of the project which would help in better performance of the team.
+
+Have exposure in leading a team sized 25-30 members every year for non-profit event ensuring to make a meaningful impact towards the society
+
+
+shweta Bharti Assistant collector UPSC

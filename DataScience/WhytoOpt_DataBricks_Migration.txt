@@ -1,0 +1,25 @@
+Appreciate you for sharing this, could you please let me know more on Databricks and Migration and pre and post issues and changes. Please answers below questions which will really help us.
+
+1-What factors motivated the customers to migrate their database to Databricks?
+
+2- What pre checks and information were required  which helped in migration planing?
+
+3-What were the major changes you faced for the migration and how you overcome it?
+
+4-how you have migrated the database. What method you used and why?
+
+5- List of issues that you resolved which came after the migration ?
+
+Answer - 
+
+Technology consolidation happening in  Kaiser its lot of license cost and for any analytical platform databricks helping lot they have planning to integrate with open ai
+
+
+
+
+To get training access in Databricks 
+
+https://www.databricks.com/learn/free-edition
+
+
+
